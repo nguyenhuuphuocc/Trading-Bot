@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.streamlit/
+local_data/*.csv
+local_data/*.db
+local_data/*.sqlite
+local_data/*.sqlite3
+local_data/*.log
+
